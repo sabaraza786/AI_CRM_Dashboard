@@ -1,1 +1,4 @@
 .env
+git add .
+git commit -m "Removed node_modules and env from tracking"
+git push origin main
