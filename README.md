@@ -23,4 +23,28 @@ Follow these steps to run the project locally on your machine:
 
 ### 1. Clone the Repository
 ```bash
-git clone 
+git clone
+
+https://github.com
+
+
+cd AI_CRM_Dashboard
+```
+
+### 2. Install Dependencies
+```bash
+npm install
+```
+
+### 3. Run the Development Server
+```bash
+npm run dev
+# or
+npm start
+```
+
+## 📬 Contact
+
+- **Developer:** [Saba Raza]( https://github.com )
+- **Project Link:** [https://github.com/AI_CRM_Dashboard](https://github.com/AI_CRM_Dashboard)
+
