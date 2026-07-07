@@ -1,0 +1,12 @@
+# Node modules ko block karne ke liye
+node_modules/
+**/node_modules/
+
+# Env files ke liye
+.env
+*.local
+
+# Logs aur baki kachra files
+*.log
+.vscode/
+.DS_Store
