@@ -6,7 +6,8 @@
   "type": "module",
   "scripts": {
   "start": "node server.js",
-  "dev": "set NODE_OPTIONS=--openssl-legacy-provider && nodemon server.js"
+  "dev": "set NODE_OPTIONS=--openssl-legacy-provider && nodemon server.js" ,
+  "seed": "node seed.js"
 },
   "keywords": [
     "crm",
